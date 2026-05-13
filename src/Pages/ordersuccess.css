@@ -1,0 +1,7 @@
+.ordersuccess .summary { display:grid; gap:.5rem; margin:1rem auto; max-width:420px; }
+.ordersuccess .summary div { display:flex; justify-content:space-between; padding:.5rem 1rem; border:1px solid #e5e7eb; border-radius:12px; background:#fff; }
+.ordersuccess .ship { padding:1rem; }
+.btn { display:inline-block; padding:.6rem 1rem; border:1px solid #111; border-radius:12px; text-decoration:none; }
+.btn.outline { background:#fff; }
+.btn:not(.outline) { background:#111; color:#fff; }
+.muted { color:#6b7280; }
